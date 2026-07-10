@@ -1,0 +1,59 @@
+# System & OS
+.DS_Store
+Thumbs.db
+
+# Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+build/
+.npm
+*.log
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Specific
+.env
+.env.*
+!.env.example
+*.postman_dump.json
+.gemini/
+.agents/
+.agent/
+_agents/
+_agent/
+brain/
+.antigravitycli/
+
+# Java & Maven
+target/
+*.jar
+*.war
+*.ear
+*.class
+.mvn/
+.classpath
+.project
+.settings/
+*.log
+*.err
+*.out
